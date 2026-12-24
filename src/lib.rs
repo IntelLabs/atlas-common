@@ -56,7 +56,7 @@
 //! }
 //! ```
 
-#![doc(html_root_url = "https://docs.rs/atlas-common/0.1.0")]
+#![doc(html_root_url = "https://docs.rs/atlas-common/0.1.2")]
 
 // Common error types are always available
 pub mod error;

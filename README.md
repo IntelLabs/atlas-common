@@ -2,11 +2,10 @@
 ![GitHub License](https://img.shields.io/github/license/IntelLabs/atlas-common)
 [![Crates.io](https://img.shields.io/crates/v/atlas-common.svg)](https://crates.io/crates/atlas-common)
 [![Documentation](https://docs.rs/atlas-common/badge.svg)](https://docs.rs/atlas-common)  
-<!-- Touched 8/3/2026 -->
 
 # Atlas Common
 
-⚠️ **Disclaimer**: This project is currently in active development. The code is **not stable** and **not intended for use in production environments**. Interfaces, features, and behaviors are subject to change without notice.
+⚠️ **Disclaimer**: Interfaces, features and behaviors in this project are **not stable**. This project is **not intended for use in production environments**.
 
 Core functionality for machine learning provenance tracking with [C2PA](https://spec.c2pa.org/specifications/specifications/2.2/index.html) (Coalition for Content Provenance and Authenticity) support.
 
@@ -15,7 +14,7 @@ Atlas Common provides essential building blocks for creating content authenticit
 ## Features
 
 - 🔐 **Cryptographic Hashing**: SHA-256/384/512 with constant-time comparison
-- 📋 **C2PA Metadata**: Types and utilities for C2PA manifest management  
+- 📋 **C2PA Metadata**: Types and utilities for C2PA manifest management
 - 💾 **Storage Abstractions**: Backend-agnostic storage interfaces
 - ✅ **Validation**: Validation for manifests, URNs, and hashes
 - 🛡️ **Secure File Operations**: Protection against symlink and hardlink attacks
@@ -27,7 +26,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-atlas-common = "0.1.0"
+atlas-common = "0.1.2"
 ```
 
 ### Feature Flags
@@ -44,7 +43,7 @@ To use specific features:
 
 ```toml
 [dependencies]
-atlas-common = { version = "0.1.0", features = ["all"] }
+atlas-common = { version = "0.1.2", features = ["<flag>"] }
 ```
 
 ## Quick Start
